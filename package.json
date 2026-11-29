@@ -1,0 +1,19 @@
+{
+  "name": "tenant-subdomain-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/marketplace_provisioning.ts",
+    "test": "node --experimental-strip-types src/marketplace_provisioning.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^5.7.2"
+  }
+}
